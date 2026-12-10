@@ -1,0 +1,1 @@
+Open index.html in a browser. Keep the résumé PDF in the same folder. For hosting, upload both index.html and Abdullah-Al-Ghafri-Resume.pdf to the same directory. The PDF is the original supplied file and includes personal contact details. No hosting account or domain has been created.
